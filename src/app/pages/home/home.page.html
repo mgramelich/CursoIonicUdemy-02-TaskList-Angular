@@ -1,0 +1,21 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title class="ion-text-center"> Task List </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-item>
+    <ion-input
+      type="text"
+      placeholder="Nova tarefa..."
+      name="task"
+      [(ngModel)]="task"
+    />
+
+    <ion-button (click)="addTask()">
+      <ion-icon name="add-outline"></ion-icon>
+      Adicionar
+    </ion-button>
+  </ion-item>
+</ion-content>
